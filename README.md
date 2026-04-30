@@ -86,8 +86,3 @@ A convenience script is included:
 ```bash
 ./scripts/test.sh /path/to/hermes-agent
 ```
-
-## Status
-
-Extracted from the closed upstream Hermes Agent PR:
-https://github.com/NousResearch/hermes-agent/pull/17995
